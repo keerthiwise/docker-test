@@ -1,0 +1,32 @@
+package com.demoweb.contoller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import com.demoweb.entity.Registrations;
+
+@Controller
+public class RegistrationController {
+	
+	//Handler method
+	
+	//http://localhost:8080/view
+	
+	@RequestMapping("/view")
+	public String viewRegistrationsPage() {
+		return "registration";
+	}
+	
+	@RequestMapping("/saveRegistrations")
+	public String saveRegistrations(Registrations registrations) {
+		
+		System.out.println(registrations.getId());
+		System.out.println(registrations.getName());
+		System.out.println(registrations.getEmailId());
+
+		return null;
+
+	}
+	
+	
+}

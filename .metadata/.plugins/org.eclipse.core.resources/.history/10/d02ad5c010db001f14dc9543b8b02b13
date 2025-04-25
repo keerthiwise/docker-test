@@ -1,0 +1,5 @@
+package com.demoweb.repository;
+
+public interface RegistrationsRepository {
+
+}

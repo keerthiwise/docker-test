@@ -1,0 +1,48 @@
+package com.demoweb.contoller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.ModelAttribute;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import com.demoweb.entity.Registrations;
+import com.demoweb.service.RegistrationsService;
+
+@Controller
+public class RegistrationsController {
+	
+	@Autowired
+	private RegistrationsService registrationsService;
+	
+	
+	//Handler method
+	
+	//http://localhost:8080/views
+	
+	@RequestMapping("/views")
+	public String viewRegistrationsPage() {
+		return "registrations";
+	}
+	
+	@RequestMapping("/saveRegistrations")
+	public String saveRegistrations(
+			@RequestParam String name,
+				@RequestParam String emailId,
+				@RequestParam String mobile
+				Model model) {
+		
+		registrationsService.saveRegistrations(registrations);
+		model.addAttribute("msg", "record is saved");
+//				(@ModelAttribute Registrations registrations, Model model) 
+//		
+//		System.out.println(registrations.getId());
+//		System.out.println(registrations.getName());
+//		System.out.println(registrations.getEmailId());
+
+		return "registrations";
+
+	}
+	
+
+}

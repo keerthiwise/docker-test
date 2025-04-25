@@ -1,0 +1,21 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>registration</title>
+</head>
+<body>
+
+<h2> enter the details</h2>
+<from action="saveRegistrations" method="post">
+<pre>
+
+name <input type="text"/>
+</pre>
+
+</from>
+
+</body>
+</html>
